@@ -49,7 +49,8 @@ $manifest = [ordered]@{
   sha256      = $sha
   notes       = $Notes
 }
-$manifest | ConvertTo-Json -Depth 4 | Set-Content "update.json" -Encoding UTF8
+$utf8 = New-Object System.Text.UTF8Encoding($false)
+[IO.File]::WriteAllText((Join-Path $PWD "update.json"), ($manifest | ConvertTo-Json -Depth 4), $utf8)
 Copy-Item $apkItem.FullName $apkName -Force
 
 # 4. Dépôt (créé au premier lancement)
