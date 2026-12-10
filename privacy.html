@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUR — Politique de confidentialité</title>
+<style>
+:root{--bg:#fbf7ec;--ink:#123238;--mut:#5c6f6d;--gold:#a97c1f;--line:#e6dcc0;--card:#fffdf7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,sans-serif}
+header{background:linear-gradient(160deg,#0b4148,#062b30);color:#fbf1d2;padding:44px 22px 34px;text-align:center}
+header .brand{font-size:13px;letter-spacing:.32em;color:#e8c56a;font-weight:700}
+header h1{margin:10px 0 6px;font-size:clamp(24px,5vw,34px);font-weight:800}
+header p{margin:0;color:#9fbdb3;font-size:14px}
+main{max-width:820px;margin:-18px auto 0;padding:0 20px 70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 26px 10px;box-shadow:0 18px 40px -30px rgba(0,0,0,.45)}
+h2{font-size:19px;margin:26px 0 8px;color:#0b4148}
+h2:first-of-type{margin-top:4px}
+p,li{color:#274248}
+ul{padding-left:22px;margin:8px 0}
+.muted{color:var(--mut);font-size:13.5px}
+.box{background:#f3ecd8;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;font-size:14px}
+.email{font-weight:700;color:#0b4148;background:#fff3cc;padding:1px 6px;border-radius:6px}
+footer{max-width:820px;margin:0 auto;padding:0 20px 50px;color:var(--mut);font-size:13px;text-align:center}
+a{color:#0b5c5e}
+@media(max-width:520px){.card{padding:20px 18px 6px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">☾ NOUR ☽</div>
+  <h1>Politique de confidentialité</h1>
+  <p>Application Android NOUR — Coran, horaires de prière, Qibla, hadiths</p>
+</header>
+<main>
+  <div class="card">
+    <p class="muted">Dernière mise à jour : 10 décembre 2026 — version 2.7</p>
+
+    <h2>1. En résumé</h2>
+    <p>NOUR ne demande <b>aucun compte</b>, ne contient <b>aucune publicité</b>, <b>aucun traceur</b> et <b>aucune analyse d’audience</b>. Tes préférences (langue, thème, ville, favoris, position de lecture) restent <b>sur ton téléphone</b>. La seule donnée transmise à un service externe est ta <b>position</b>, et uniquement pour calculer les horaires de prière et la direction de la Qibla.</p>
+
+    <h2>2. Données traitées</h2>
+    <ul>
+      <li><b>Position (facultative)</b> : utilisée pour calculer les horaires de prière et la direction de la Qibla. Elle est envoyée à l’API <b>Aladhan</b> (<a href="https://aladhan.com" rel="noopener">aladhan.com</a>) sous forme de latitude/longitude, le temps de la requête. Tu peux aussi saisir une ville manuellement.</li>
+      <li><b>Préférences et contenus locaux</b> : langue, thème, méthode de calcul, favoris, dernière lecture, Coran téléchargé hors ligne. Stockés localement (stockage du navigateur/WebView et IndexedDB) et supprimés avec l’application.</li>
+      <li><b>Notifications</b> : si tu les autorises, NOUR affiche des rappels d’adhan et de prière. Aucune donnée n’est envoyée pour cela.</li>
+    </ul>
+
+    <h2>3. Services tiers contactés</h2>
+    <p>Pour afficher les contenus, l’application effectue des requêtes HTTPS directes vers :</p>
+    <ul>
+      <li><b>api.aladhan.com</b> — horaires de prière et Qibla (position transmise).</li>
+      <li><b>api.alquran.cloud</b> — texte du Coran et traductions.</li>
+      <li><b>cdn.jsdelivr.net</b> — recueils de hadiths (projet fawazahmed0/hadith-api).</li>
+      <li><b>mp3quran.net</b> — liste des récitateurs et fichiers audio du Coran.</li>
+    </ul>
+    <p>Ces services reçoivent techniquement ton adresse IP, comme pour toute requête Internet. Consulte leurs politiques respectives pour plus de détails. NOUR n’envoie ni identifiant de compte, ni identifiant publicitaire.</p>
+
+    <h2>4. Publicité, mesure et partage</h2>
+    <p>Aucune publicité, aucun outil de mesure d’audience, aucun profileur, aucune revente de données. NOUR ne partage aucune donnée avec des courtiers en données.</p>
+
+    <h2>5. Conservation</h2>
+    <p>Les données restent sur ton appareil jusqu’à ce que tu effaces les données de l’application ou la désinstalles. Les requêtes vers les services tiers ne sont pas conservées par NOUR : l’application n’exploite aucun serveur personnel.</p>
+
+    <h2>6. Sécurité</h2>
+    <p>Les échanges avec les services tiers utilisent <b>HTTPS</b>. L’application n’accepte pas de contenu mixte et n’active pas le débogage WebView en version release.</p>
+
+    <h2>7. Enfants</h2>
+    <p>NOUR est une application cultuelle et éducative, sans contenu réservé aux adultes, sans achat intégré et sans interaction entre utilisateurs. Elle peut être utilisée par un public familial.</p>
+
+    <h2>8. Tes choix</h2>
+    <ul>
+      <li>Refuser la localisation et saisir une ville à la main.</li>
+      <li>Refuser les notifications dans Android ou dans l’écran Adhan.</li>
+      <li>Effacer toutes les données locales via <i>Paramètres Android → Applications → NOUR → Stockage → Effacer les données</i>.</li>
+    </ul>
+
+    <h2>9. Modifications</h2>
+    <p>Cette politique peut évoluer avec l’application. La date en haut de page indique la dernière version. Les changements importants seront signalés dans les notes de version.</p>
+
+    <h2>10. Contact</h2>
+    <p>Pour toute question relative à la confidentialité : <span class="email">REMPLACER-PAR-VOTRE-EMAIL</span>.</p>
+
+    <div class="box">
+      <b>English summary</b><br>
+      NOUR has no account, no ads, no analytics and no tracker. Your settings and offline content stay on your device. Your location is sent only to Aladhan to compute prayer times and the Qibla direction. Quran, hadith and audio content come from api.alquran.cloud, cdn.jsdelivr.net and mp3quran.net. Contact: <b>REMPLACER-PAR-VOTRE-EMAIL</b>.
+    </div>
+    <p class="muted">Cette page est prévue pour être publiée telle quelle (par exemple sur GitHub Pages) et liée depuis la fiche Google Play.</p>
+  </div>
+</main>
+<footer>NOUR — Paix &amp; sérénité, chaque jour.</footer>
+</body>
+</html>
