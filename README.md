@@ -19,13 +19,13 @@ Le fichier `update.json` à la racine est lu par l'application installée. Chaqu
 | Fichier | Rôle |
 | --- | --- |
 | `update.json` | Manifeste lu par l'application (version, URL de l'APK, SHA-256, notes). |
-| `Nour-2.7-direct.apk` | APK release signée de la version courante. |
+| `Nour-2.8-direct.apk` | APK release signée de la version courante. |
 | `publish.ps1` | Script de publication d'une nouvelle version. |
 
 ## Vérifier une APK
 
 ```powershell
-Get-FileHash .\Nour-2.7-direct.apk -Algorithm SHA256
+Get-FileHash .\Nour-2.8-direct.apk -Algorithm SHA256
 ```
 
 Le hash doit correspondre à celui de `update.json`.
