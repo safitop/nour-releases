@@ -1,7 +1,7 @@
 {
-    "versionCode":  11,
-    "versionName":  "2.8",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v2.8/Nour-2.8-direct.apk",
-    "sha256":  "6d2bc6fb5218b459669c1b76ef5e92558bbe54a3d60a6978e539b6b87dd7653f",
-    "notes":  "Nouveautés 2.8 : réglages de calcul avancés (méthode, école Asr, hautes latitudes, ajustement par prière) ; calendrier mensuel ; partage des horaires en image ; favoris de versets et de hadiths ; carte Ramadan avec compte à rebours ; widget d\u0027écran d\u0027accueil avec la prochaine prière. Tes données et réglages sont conservés."
+    "versionCode":  12,
+    "versionName":  "2.8.1",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v2.8.1/Nour-2.8.1-direct.apk",
+    "sha256":  "ecfffbc8560640d6660f46f3d7f15b6410fbb0b55147591a5f7767ff8ab80c66",
+    "notes":  "Nouveautes 2.8.1 : le numero de version est desormais affiche dans Plus \u003e Application (lu depuis l APK). Toutes les fonctions de la 2.8 sont conservees : calcul avance, calendrier mensuel, partage des horaires, favoris, carte Ramadan et widget. Tes donnees et reglages sont conserves."
 }
