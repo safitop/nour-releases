@@ -1,7 +1,7 @@
 {
-    "versionCode":  12,
-    "versionName":  "2.8.1",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v2.8.1/Nour-2.8.1-direct.apk",
-    "sha256":  "ecfffbc8560640d6660f46f3d7f15b6410fbb0b55147591a5f7767ff8ab80c66",
-    "notes":  "Nouveautes 2.8.1 : le numero de version est desormais affiche dans Plus \u003e Application (lu depuis l APK). Toutes les fonctions de la 2.8 sont conservees : calcul avance, calendrier mensuel, partage des horaires, favoris, carte Ramadan et widget. Tes donnees et reglages sont conserves."
+    "versionCode":  13,
+    "versionName":  "2.9.1",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v2.9.1/Nour-2.9.1-direct.apk",
+    "sha256":  "cb3bd6e4910c61b2605a40da0f0183858d9362c592292eb5750e2cfe2c7864df",
+    "notes":  "Nouveautes 2.9.1 : un panneau Fiabiliser l adhan verifie les notifications, les alarmes exactes et l optimisation de la batterie, avec acces direct aux reglages Android. Trois modes d adhan : complet, notification silencieuse a l heure, ou desactive. Date hegirienne ajustable de -1 a +1 jour. Toutes les fonctions precedentes sont conservees. Tes donnees et reglages sont conserves."
 }
