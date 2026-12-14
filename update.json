@@ -1,7 +1,7 @@
 {
-    "versionCode":  14,
-    "versionName":  "2.9.2",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v2.9.2/Nour-2.9.2-direct.apk",
-    "sha256":  "d894d0a0b0809b854d287f16457a2fcef7dcdac4275ac1b6e20db59d6d3f0463",
-    "notes":  "Nouveautes 2.9.2 : Quiz du jour avec 50 questions et 30 versets a trous, sessions de 10 questions, score et serie quotidienne, utilisable hors ligne. Contenu en francais, arabe et anglais, relu. Carte Quiz du jour sur l accueil et entree dans Plus, Outils. Toutes les fonctions precedentes sont conservees. Tes donnees et reglages sont conserves."
+    "versionCode":  15,
+    "versionName":  "2.9.3",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v2.9.3/Nour-2.9.3-direct.apk",
+    "sha256":  "e0e6bd3e7b9ab568ba1d3d63e7f1e1a91bf7f9ca34fe59e8aa6c5f8717ef70a0",
+    "notes":  "Nouveautes 2.9.3 : Asila en 10 niveaux de 10 questions, avec un deblocage progressif a 8 sur 10, des etoiles pour les niveaux reussis et la possibilite de rejouer chaque niveau. Le mode Melange garde son equilibre avec 6 questions et 4 versets a trous. Progression enregistree sur ton telephone, sans compte et sans publicite. Toutes les fonctions precedentes sont conservees et tes donnees sont conservees."
 }
