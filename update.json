@@ -1,7 +1,7 @@
 {
-    "versionCode":  13,
-    "versionName":  "2.9.1",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v2.9.1/Nour-2.9.1-direct.apk",
-    "sha256":  "cb3bd6e4910c61b2605a40da0f0183858d9362c592292eb5750e2cfe2c7864df",
-    "notes":  "Nouveautes 2.9.1 : un panneau Fiabiliser l adhan verifie les notifications, les alarmes exactes et l optimisation de la batterie, avec acces direct aux reglages Android. Trois modes d adhan : complet, notification silencieuse a l heure, ou desactive. Date hegirienne ajustable de -1 a +1 jour. Toutes les fonctions precedentes sont conservees. Tes donnees et reglages sont conserves."
+    "versionCode":  14,
+    "versionName":  "2.9.2",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v2.9.2/Nour-2.9.2-direct.apk",
+    "sha256":  "d894d0a0b0809b854d287f16457a2fcef7dcdac4275ac1b6e20db59d6d3f0463",
+    "notes":  "Nouveautes 2.9.2 : Quiz du jour avec 50 questions et 30 versets a trous, sessions de 10 questions, score et serie quotidienne, utilisable hors ligne. Contenu en francais, arabe et anglais, relu. Carte Quiz du jour sur l accueil et entree dans Plus, Outils. Toutes les fonctions precedentes sont conservees. Tes donnees et reglages sont conserves."
 }
