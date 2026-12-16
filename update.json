@@ -1,7 +1,7 @@
 {
-    "notes":  "Correctif 3.0.2 : Tajwid accessible depuis la page d accueil (tuile) + l ecran Tajwid ne se ferme plus tout seul au demarrage (conflit avec le chargement des pubs). Inclut le correctif micro 3.0.1 (bouton Ouvrir les reglages). Relecture humaine requise avant diffusion large.",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.2/Nour-3.0.2-direct.apk",
-    "versionCode":  18,
-    "versionName":  "3.0.2",
-    "sha256":  "e5b2805c4e4afe7abb90771e3eddc135e688a48e3e51604e397ff751afd12883"
+    "notes":  "Correctif 3.0.3 : Tajwid - bouton permanent Ouvrir les reglages (micro) visible sur l ecran Tajwid + ouverture des reglages de l app plus fiable. Evite aussi que le chargement des pubs ne ferme un sous-ecran. Relecture humaine requise avant diffusion large.",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.3/Nour-3.0.3-direct.apk",
+    "versionCode":  19,
+    "versionName":  "3.0.3",
+    "sha256":  "d93448008d36156482c468769c5f71f94dc0b2f477d40b933cd804ed6df0303e"
 }
