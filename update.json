@@ -1,7 +1,7 @@
 {
-    "versionCode":  15,
-    "versionName":  "2.9.3",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v2.9.3/Nour-2.9.3-direct.apk",
-    "sha256":  "e0e6bd3e7b9ab568ba1d3d63e7f1e1a91bf7f9ca34fe59e8aa6c5f8717ef70a0",
-    "notes":  "Nouveautes 2.9.3 : Asila en 10 niveaux de 10 questions, avec un deblocage progressif a 8 sur 10, des etoiles pour les niveaux reussis et la possibilite de rejouer chaque niveau. Le mode Melange garde son equilibre avec 6 questions et 4 versets a trous. Progression enregistree sur ton telephone, sans compte et sans publicite. Toutes les fonctions precedentes sont conservees et tes donnees sont conservees."
+    "notes":  "Nouveautes 3.0.0 : Bukhari et Muslim ajoutes aux hadiths (pagination, cache hors ligne). Tafsir des versets (editions verifiees). Tajwid : regles, enregistrement micro et analyse indicative/experimentale (ne certifie pas la recitation). Banniere publicitaire discrete optionnelle, uniquement avec consentement explicite et configuration AdMob (desactivee par defaut). Base fiqh 4 madhhabs (contenu en attente de relecture). Quiz enrichi. Correction email contact confidentialite. Toutes les fonctions precedentes sont conservees et tes donnees sont conservees. (Relecture humaine du quiz/tajwid/fiqh requise avant diffusion large.)",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.0/Nour-3.0.0-direct.apk",
+    "versionCode":  16,
+    "versionName":  "3.0.0",
+    "sha256":  "a3246f4d557e940e3c95ffe52bcd5a5e57b392e40892efed8519911d6062cf80"
 }

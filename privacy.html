@@ -34,15 +34,16 @@ a{color:#0b5c5e}
 </header>
 <main>
   <div class="card">
-    <p class="muted">Dernière mise à jour : 12 décembre 2026 - version 2.8.1</p>
+    <p class="muted">Dernière mise à jour : 15 décembre 2026 — prise en compte des bannières publicitaires configurables</p>
 
     <h2>1. En résumé</h2>
-    <p>NOUR ne demande <b>aucun compte</b>, ne contient <b>aucune publicité</b>, <b>aucun traceur</b> et <b>aucune analyse d’audience</b>. Tes préférences (langue, thème, ville, favoris, position de lecture) restent <b>sur ton téléphone</b>. La seule donnée transmise à un service externe est ta <b>position</b>, et uniquement pour calculer les horaires de prière et la direction de la Qibla.</p>
+    <p>NOUR ne demande <b>aucun compte</b> et n’intègre <b>ni traceur propre ni outil d’analyse d’audience</b>. Des <b>bannières publicitaires discrètes</b> peuvent être affichées <b>uniquement si cette fonction est activée dans la version installée et après ton consentement explicite</b> : tu peux accepter ou refuser, puis changer ton choix à tout moment dans l’application. Si <b>Google AdMob n’est pas configuré</b> (identifiants non fournis), <b>aucune annonce n’est demandée ni affichée</b>. Tes préférences (langue, thème, ville, favoris, position de lecture) restent <b>sur ton téléphone</b>. En dehors de la publicité lorsqu’elle est activée (section 4), la seule donnée transmise par NOUR à un service externe est ta <b>position</b>, et uniquement pour calculer les horaires de prière et la direction de la Qibla.</p>
 
     <h2>2. Données traitées</h2>
     <ul>
       <li><b>Position (facultative)</b> : utilisée pour calculer les horaires de prière et la direction de la Qibla. Elle est envoyée à l’API <b>Aladhan</b> (<a href="https://aladhan.com" rel="noopener">aladhan.com</a>) sous forme de latitude/longitude, le temps de la requête. Tu peux aussi saisir une ville manuellement.</li>
-      <li><b>Préférences et contenus locaux</b> : langue, thème, méthode de calcul, favoris, dernière lecture, Coran téléchargé hors ligne. Stockés localement (stockage du navigateur/WebView et IndexedDB) et supprimés avec l’application.</li>
+      <li><b>Préférences et contenus locaux</b> : langue, thème, méthode de calcul, favoris, dernière lecture, choix publicitaire, Coran téléchargé hors ligne. Stockés localement (stockage du navigateur/WebView et IndexedDB) et supprimés avec l’application.</li>
+      <li><b>Préférence publicitaire</b> : ton choix <b>Accepter / Refuser</b> est enregistré <b>localement</b> sur l’appareil. Aucun compte n’est créé et le code de NOUR n’envoie aucune donnée personnelle pour ce choix.</li>
       <li><b>Notifications</b> : si tu les autorises, NOUR affiche des rappels d’adhan et de prière. Aucune donnée n’est envoyée pour cela.</li>
     </ul>
 
@@ -53,23 +54,34 @@ a{color:#0b5c5e}
       <li><b>api.alquran.cloud</b> — texte du Coran et traductions.</li>
       <li><b>cdn.jsdelivr.net</b> — recueils de hadiths (projet fawazahmed0/hadith-api).</li>
       <li><b>mp3quran.net</b> — liste des récitateurs et fichiers audio du Coran.</li>
+      <li><b>Google AdMob</b> — uniquement si la bannière est activée et après ton consentement (section 4). Sinon, aucun appel à AdMob n’est effectué à des fins publicitaires.</li>
     </ul>
-    <p>Ces services reçoivent techniquement ton adresse IP, comme pour toute requête Internet. Consulte leurs politiques respectives pour plus de détails. NOUR n’envoie ni identifiant de compte, ni identifiant publicitaire.</p>
+    <p>Ces services reçoivent techniquement ton adresse IP, comme pour toute requête Internet. Consulte leurs politiques respectives pour plus de détails. Le code de NOUR n’envoie ni identifiant de compte ni identifiant publicitaire ; si la publicité est activée, le SDK AdMob peut traiter certains identifiants (section 4).</p>
 
-    <h2>4. Publicité, mesure et partage</h2>
-    <p>Aucune publicité, aucun outil de mesure d’audience, aucun profileur, aucune revente de données. NOUR ne partage aucune donnée avec des courtiers en données.</p>
+    <h2>4. Publicité / Advertising</h2>
+    <p><b>Par défaut, aucune annonce n’est demandée.</b> Les identifiants Google AdMob réels (App ID et ID d’unité de bannière) ne sont pas fournis dans cette version : la bannière est donc <b>désactivée</b> tant qu’elle n’est pas configurée. Lorsqu’elle est activée, une petite bannière peut être affichée <b>uniquement après ton consentement explicite</b>. Un écran te propose <b>Accepter</b> ou <b>Refuser</b>, et tu peux modifier ton choix à tout moment via <i>Préférences pub</i> dans l’application. Si tu refuses, NOUR ne demande aucune annonce et ne contacte pas AdMob à des fins publicitaires.</p>
+    <p><b>Ce qui est stocké sur ton appareil :</b> uniquement ton choix de consentement (accepté/refusé), enregistré localement. Aucun compte n’est créé et le code de NOUR n’envoie aucune donnée personnelle à AdMob.</p>
+    <p><b>Ce que le SDK Google AdMob peut collecter lorsque la publicité est activée</b>, selon la documentation de Google :</p>
+    <ul>
+      <li>l’<b>adresse IP</b> et une <b>localisation approximative déduite de l’IP</b> ;</li>
+      <li>des <b>identifiants d’appareil ou de compte</b>, notamment l’<b>AAID</b> (identifiant publicitaire Android) et l’<b>App Set ID</b> ;</li>
+      <li>les <b>interactions avec l’application et les annonces</b> ;</li>
+      <li>des <b>données de diagnostic</b> et de performance du SDK.</li>
+    </ul>
+    <p>Ces échanges sont <b>chiffrés en transit (HTTPS/TLS)</b>. Ils sont traités par <b>Google</b> conformément à sa politique de confidentialité et à ses propres durées de conservation : NOUR ne conserve pas ces données et n’exploite aucun serveur publicitaire. NOUR n’utilise pas d’outil d’analyse d’audience propre et ne revend pas de données à des courtiers.</p>
 
     <h2>5. Conservation</h2>
-    <p>Les données restent sur ton appareil jusqu’à ce que tu effaces les données de l’application ou la désinstalles. Les requêtes vers les services tiers ne sont pas conservées par NOUR : l’application n’exploite aucun serveur personnel.</p>
+    <p>Les données de NOUR (préférences, favoris, choix de consentement) restent sur ton appareil jusqu’à ce que tu effaces les données de l’application ou la désinstalles. Les requêtes vers les services tiers ne sont pas conservées par NOUR : l’application n’exploite aucun serveur personnel. La durée de conservation des données traitées par Google AdMob, lorsque la publicité est activée, est définie par Google dans sa propre politique ; NOUR n’y a pas accès.</p>
 
     <h2>6. Sécurité</h2>
-    <p>Les échanges avec les services tiers utilisent <b>HTTPS</b>. L’application n’accepte pas de contenu mixte et n’active pas le débogage WebView en version release.</p>
+    <p>Les échanges avec les services tiers, y compris les appels au SDK AdMob lorsque la publicité est activée, utilisent <b>HTTPS/TLS</b>. L’application n’accepte pas de contenu mixte et n’active pas le débogage WebView en version release.</p>
 
     <h2>7. Enfants</h2>
     <p>NOUR est une application cultuelle et éducative, sans contenu réservé aux adultes, sans achat intégré et sans interaction entre utilisateurs. Elle peut être utilisée par un public familial.</p>
 
     <h2>8. Tes choix</h2>
     <ul>
+      <li>Accepter ou refuser les bannières publicitaires, et modifier ton choix via <i>Préférences pub</i> dans l’application. Aucune annonce n’est demandée si AdMob n’est pas configuré.</li>
       <li>Refuser la localisation et saisir une ville à la main.</li>
       <li>Refuser les notifications dans Android ou dans l’écran Adhan.</li>
       <li>Effacer toutes les données locales via <i>Paramètres Android → Applications → NOUR → Stockage → Effacer les données</i>.</li>
@@ -79,13 +91,13 @@ a{color:#0b5c5e}
     <p>Cette politique peut évoluer avec l’application. La date en haut de page indique la dernière version. Les changements importants seront signalés dans les notes de version.</p>
 
     <h2>10. Contact</h2>
-    <p>Pour toute question relative à la confidentialité : <span class="email">othman.av@gmail.com</span>.</p>
+    <p>Pour toute question relative à la confidentialité : <span class="email">othman.av@gmail.com</span> <b>— TO REPLACE / À REMPLACER AVANT PUBLICATION</b>.</p>
 
     <div class="box">
       <b>English summary</b><br>
-      NOUR has no account, no ads, no analytics and no tracker. Your settings and offline content stay on your device. Your location is sent only to Aladhan to compute prayer times and the Qibla direction. Quran, hadith and audio content come from api.alquran.cloud, cdn.jsdelivr.net and mp3quran.net. Contact: <b>othman.av@gmail.com</b>.
+      NOUR has no account and no app-owned analytics or trackers. Discreet banner ads may be shown only if enabled in this version and after your explicit consent: you can accept or decline and change your preference at any time in the app; no ad requests are made when Google AdMob is not configured. When enabled, the AdMob SDK may process your IP address and approximate location derived from it, device or account identifiers (AAID, App Set ID), app and ad interactions, and diagnostics, encrypted in transit and retained under Google's policy. Your settings and offline content stay on your device. Your location is sent only to Aladhan to compute prayer times and the Qibla direction. Quran, hadith and audio content come from api.alquran.cloud, cdn.jsdelivr.net and mp3quran.net. Contact: <b>othman.av@gmail.com (TO REPLACE)</b>.
     </div>
-    <p class="muted">Cette page est prévue pour être publiée telle quelle (par exemple sur GitHub Pages) et liée depuis la fiche Google Play.</p>
+    <p class="muted">Cette page est prévue pour être publiée telle quelle une fois l’adresse de contact remplacée (TO REPLACE) et l’URL publique vérifiée, puis liée depuis la fiche Google Play.</p>
   </div>
 </main>
 <footer>NOUR — Paix &amp; sérénité, chaque jour.</footer>
