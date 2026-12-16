@@ -1,7 +1,7 @@
 {
-    "notes":  "Correctif 3.0.1 : Tajwid — correction du micro refuse (bouton pour ouvrir les reglages de l app quand la permission micro est refusee) + message plus clair. Inclut aussi les nouveautes 3.0.0 (Bukhari/Muslim, tafsir, tajwid, quiz enrichi, banniere optionnelle avec consentement desactivee par defaut). Relecture humaine requise avant diffusion large.",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.1/Nour-3.0.1-direct.apk",
-    "versionCode":  17,
-    "versionName":  "3.0.1",
-    "sha256":  "5e4291a4b39798ca70e1f0f9319b65d95b936ae4214e346ece5e792da67f64e6"
+    "notes":  "Correctif 3.0.2 : Tajwid accessible depuis la page d accueil (tuile) + l ecran Tajwid ne se ferme plus tout seul au demarrage (conflit avec le chargement des pubs). Inclut le correctif micro 3.0.1 (bouton Ouvrir les reglages). Relecture humaine requise avant diffusion large.",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.2/Nour-3.0.2-direct.apk",
+    "versionCode":  18,
+    "versionName":  "3.0.2",
+    "sha256":  "e5b2805c4e4afe7abb90771e3eddc135e688a48e3e51604e397ff751afd12883"
 }
