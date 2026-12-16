@@ -1,7 +1,7 @@
 {
-    "notes":  "Nouveautes 3.0.0 : Bukhari et Muslim ajoutes aux hadiths (pagination, cache hors ligne). Tafsir des versets (editions verifiees). Tajwid : regles, enregistrement micro et analyse indicative/experimentale (ne certifie pas la recitation). Banniere publicitaire discrete optionnelle, uniquement avec consentement explicite et configuration AdMob (desactivee par defaut). Base fiqh 4 madhhabs (contenu en attente de relecture). Quiz enrichi. Correction email contact confidentialite. Toutes les fonctions precedentes sont conservees et tes donnees sont conservees. (Relecture humaine du quiz/tajwid/fiqh requise avant diffusion large.)",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.0/Nour-3.0.0-direct.apk",
-    "versionCode":  16,
-    "versionName":  "3.0.0",
-    "sha256":  "a3246f4d557e940e3c95ffe52bcd5a5e57b392e40892efed8519911d6062cf80"
+    "notes":  "Correctif 3.0.1 : Tajwid — correction du micro refuse (bouton pour ouvrir les reglages de l app quand la permission micro est refusee) + message plus clair. Inclut aussi les nouveautes 3.0.0 (Bukhari/Muslim, tafsir, tajwid, quiz enrichi, banniere optionnelle avec consentement desactivee par defaut). Relecture humaine requise avant diffusion large.",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.1/Nour-3.0.1-direct.apk",
+    "versionCode":  17,
+    "versionName":  "3.0.1",
+    "sha256":  "5e4291a4b39798ca70e1f0f9319b65d95b936ae4214e346ece5e792da67f64e6"
 }
