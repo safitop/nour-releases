@@ -45,6 +45,7 @@ a{color:#0b5c5e}
       <li><b>Préférences et contenus locaux</b> : langue, thème, méthode de calcul, favoris, dernière lecture, choix publicitaire, Coran téléchargé hors ligne. Stockés localement (stockage du navigateur/WebView et IndexedDB) et supprimés avec l’application.</li>
       <li><b>Préférence publicitaire</b> : ton choix <b>Accepter / Refuser</b> est enregistré <b>localement</b> sur l’appareil. Aucun compte n’est créé et le code de NOUR n’envoie aucune donnée personnelle pour ce choix.</li>
       <li><b>Notifications</b> : si tu les autorises, NOUR affiche des rappels d’adhan et de prière. Aucune donnée n’est envoyée pour cela.</li>
+      <li><b>Microphone</b> : utilisé uniquement dans Tajwid si tu lances un enregistrement. Le fichier audio reste sur ton appareil et n’est jamais envoyé à un serveur.</li>
     </ul>
 
     <h2>3. Services tiers contactés</h2>
@@ -71,7 +72,7 @@ a{color:#0b5c5e}
     <p>Ces échanges sont <b>chiffrés en transit (HTTPS/TLS)</b>. Ils sont traités par <b>Google</b> conformément à sa politique de confidentialité et à ses propres durées de conservation : NOUR ne conserve pas ces données et n’exploite aucun serveur publicitaire. NOUR n’utilise pas d’outil d’analyse d’audience propre et ne revend pas de données à des courtiers.</p>
 
     <h2>5. Conservation</h2>
-    <p>Les données de NOUR (préférences, favoris, choix de consentement) restent sur ton appareil jusqu’à ce que tu effaces les données de l’application ou la désinstalles. Les requêtes vers les services tiers ne sont pas conservées par NOUR : l’application n’exploite aucun serveur personnel. La durée de conservation des données traitées par Google AdMob, lorsque la publicité est activée, est définie par Google dans sa propre politique ; NOUR n’y a pas accès.</p>
+    <p>Les données de NOUR (préférences, favoris, choix de consentement, enregistrements Tajwid) restent sur ton appareil jusqu’à ce que tu effaces les données de l’application ou la désinstalles. Les requêtes vers les services tiers ne sont pas conservées par NOUR : l’application n’exploite aucun serveur personnel. La durée de conservation des données traitées par Google AdMob, lorsque la publicité est activée, est définie par Google dans sa propre politique ; NOUR n’y a pas accès.</p>
 
     <h2>6. Sécurité</h2>
     <p>Les échanges avec les services tiers, y compris les appels au SDK AdMob lorsque la publicité est activée, utilisent <b>HTTPS/TLS</b>. L’application n’accepte pas de contenu mixte et n’active pas le débogage WebView en version release.</p>
@@ -91,13 +92,13 @@ a{color:#0b5c5e}
     <p>Cette politique peut évoluer avec l’application. La date en haut de page indique la dernière version. Les changements importants seront signalés dans les notes de version.</p>
 
     <h2>10. Contact</h2>
-    <p>Pour toute question relative à la confidentialité : <span class="email">othman.av@gmail.com</span> <b>— TO REPLACE / À REMPLACER AVANT PUBLICATION</b>.</p>
+    <p>Pour toute question relative à la confidentialité : <span class="email">othman.av@gmail.com</span>.</p>
 
     <div class="box">
       <b>English summary</b><br>
-      NOUR has no account and no app-owned analytics or trackers. Discreet banner ads may be shown only if enabled in this version and after your explicit consent: you can accept or decline and change your preference at any time in the app; no ad requests are made when Google AdMob is not configured. When enabled, the AdMob SDK may process your IP address and approximate location derived from it, device or account identifiers (AAID, App Set ID), app and ad interactions, and diagnostics, encrypted in transit and retained under Google's policy. Your settings and offline content stay on your device. Your location is sent only to Aladhan to compute prayer times and the Qibla direction. Quran, hadith and audio content come from api.alquran.cloud, cdn.jsdelivr.net and mp3quran.net. Contact: <b>othman.av@gmail.com (TO REPLACE)</b>.
+      NOUR has no account and no app-owned analytics or trackers. Discreet banner ads may be shown only if enabled in this version and after your explicit consent: you can accept or decline and change your preference at any time in the app; no ad requests are made when Google AdMob is not configured. When enabled, the AdMob SDK may process your IP address and approximate location derived from it, device or account identifiers (AAID, App Set ID), app and ad interactions, and diagnostics, encrypted in transit and retained under Google's policy. Your settings and offline content stay on your device. Your location is sent only to Aladhan to compute prayer times and the Qibla direction. Tajwid recordings stay on your device and are never uploaded. Quran, hadith and audio content come from api.alquran.cloud, cdn.jsdelivr.net and mp3quran.net. Contact: <b>othman.av@gmail.com</b>.
     </div>
-    <p class="muted">Cette page est prévue pour être publiée telle quelle une fois l’adresse de contact remplacée (TO REPLACE) et l’URL publique vérifiée, puis liée depuis la fiche Google Play.</p>
+    <p class="muted">Cette page est prévue pour être publiée telle quelle une fois l’URL publique vérifiée, puis liée depuis la fiche Google Play.</p>
   </div>
 </main>
 <footer>NOUR — Paix &amp; sérénité, chaque jour.</footer>
