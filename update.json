@@ -1,7 +1,7 @@
 {
-    "notes":  "Correctif 3.0.5 : date hijri conforme au Maroc (7 Rajab au lieu de 8, decalage -1 automatique pour le pays MA, reglage manuel conserve). Enregistrement Tajwid natif et bouton Ouvrir les reglages conserves. Confidentialite inchangee.",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.5/Nour-3.0.5-direct.apk",
-    "versionCode":  21,
-    "versionName":  "3.0.5",
-    "sha256":  "a175cc40f0f6b1d6fee5a837f703e1e65ce90a33c8d629165f52a4593c94ee9b"
+    "notes":  "NOUR 3.0.6 : correction de la regle tajwid idgham (sans ghunnah devant lam et ra, avec ghunnah devant ya noon mim waw) en FR/AR/EN ; lot fiqh ajoute en brouillon NON PUBLIE (9 entrees, valide:false) ; fiches de relecture generees. Date hijri Maroc (-1 auto), enregistrement Tajwid natif et confidentialite inchanges. Analyse Tajwid toujours indicative.",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.6/Nour-3.0.6-direct.apk",
+    "versionCode":  22,
+    "versionName":  "3.0.6",
+    "sha256":  "7ed33adac7d67793f20da4967524f2e6d6dd115c4062af3b26d7b6e8f5174a12"
 }
