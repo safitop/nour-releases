@@ -1,7 +1,7 @@
 {
-    "notes":  "Correctif 3.0.4 : Tajwid enregistrement audio natif (plus fiable que getUserMedia WebView) quand le micro est autorise. Bouton Ouvrir les reglages toujours present. Mise a jour confidentialite (enregistrement local uniquement, email contact final).",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.4/Nour-3.0.4-direct.apk",
-    "versionCode":  20,
-    "versionName":  "3.0.4",
-    "sha256":  "28a675df4a1c2586d2b4e154e4898fa07057b570672bd7ce31aaaf6a9e907e07"
+    "notes":  "Correctif 3.0.5 : date hijri conforme au Maroc (7 Rajab au lieu de 8, decalage -1 automatique pour le pays MA, reglage manuel conserve). Enregistrement Tajwid natif et bouton Ouvrir les reglages conserves. Confidentialite inchangee.",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.5/Nour-3.0.5-direct.apk",
+    "versionCode":  21,
+    "versionName":  "3.0.5",
+    "sha256":  "a175cc40f0f6b1d6fee5a837f703e1e65ce90a33c8d629165f52a4593c94ee9b"
 }
