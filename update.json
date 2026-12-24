@@ -1,7 +1,7 @@
 {
-    "notes":  "NOUR 3.0.6 : correction de la regle tajwid idgham (sans ghunnah devant lam et ra, avec ghunnah devant ya noon mim waw) en FR/AR/EN ; lot fiqh ajoute en brouillon NON PUBLIE (9 entrees, valide:false) ; fiches de relecture generees. Date hijri Maroc (-1 auto), enregistrement Tajwid natif et confidentialite inchanges. Analyse Tajwid toujours indicative.",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.6/Nour-3.0.6-direct.apk",
-    "versionCode":  22,
-    "versionName":  "3.0.6",
-    "sha256":  "7ed33adac7d67793f20da4967524f2e6d6dd115c4062af3b26d7b6e8f5174a12"
+    "notes":  "NOUR 3.0.7 : Imsakiya Ramadan (calendrier mois Imsak/Fajr/Iftar + acces manuel), favoris filtres Tout/Coran/Hadith, 99 Noms d Allah en brouillon a relire, accessibilite (lisibilite + taille texte arabe jusqu a 2.0). Fiqh reste brouillon non publie (valide:false). Confidentialite inchangee.",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.7/Nour-3.0.7-direct.apk",
+    "versionCode":  23,
+    "versionName":  "3.0.7",
+    "sha256":  "2045d9d802048b07c8c83e6bfa61f88922987b744e7e984b481fbc3ad4fe8988"
 }
