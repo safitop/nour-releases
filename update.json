@@ -1,7 +1,7 @@
 {
-    "notes":  "NOUR 3.0.7 : Imsakiya Ramadan (calendrier mois Imsak/Fajr/Iftar + acces manuel), favoris filtres Tout/Coran/Hadith, 99 Noms d Allah en brouillon a relire, accessibilite (lisibilite + taille texte arabe jusqu a 2.0). Fiqh reste brouillon non publie (valide:false). Confidentialite inchangee.",
-    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.7/Nour-3.0.7-direct.apk",
-    "versionCode":  23,
-    "versionName":  "3.0.7",
-    "sha256":  "2045d9d802048b07c8c83e6bfa61f88922987b744e7e984b481fbc3ad4fe8988"
+    "notes":  "NOUR 3.0.8 : sauvegarde locale (export/import JSON favoris, reglages, progression sans compte), imsakiya Ramadan partageable en image, correctif affichage 320 px / pliables. 99 Noms et Fiqh restent brouillons non publies. Confidentialite inchangee.",
+    "url":  "https://github.com/safitop/nour-releases/releases/download/v3.0.8/Nour-3.0.8-direct.apk",
+    "versionCode":  24,
+    "versionName":  "3.0.8",
+    "sha256":  "0c8185b14f2f2ca9cda49d830ed43dc808a305e43856c7aa607ea2ef83a655f9"
 }
